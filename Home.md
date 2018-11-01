@@ -2,13 +2,13 @@
 
 本Wiki会提供一系列文章，详细阐述系统构建过程的细节，您也可以还原代码从无到有，例如“**2.在用户服务中添加认证（0.0.2）**”，末尾小括号里的就是分支版本，签出0.0.2-SNAPSHOT分支，即可将代码恢复到文章描述的阶段。
 
-# 背景
+## 背景
 您经营着一家房地产开发商，销售房产，迫切需要一套销售系统，考虑到微服务的优势，您决定使用ServiceComb Java Chassis作为微服务开发框架。
 
-# 业务流程
+## 业务流程
 用户前来购买购买产品（房产），首先需要登记用户信息，并缴纳一定数量的定金，待交易当日，挑选心仪的产品（房产），支付尾款，完成交易。
 
-# 服务拆分
+## 服务拆分
 ![](https://github.com/huaweicse/ServiceComb-CRM-WorkShop/blob/master/wiki/system-components.png)
 
 1. 前端UI服务：用户交互界面；
@@ -28,5 +28,5 @@
 
 最后两个步骤需要保证事务一致性，其中Step4包含两个扣款操作。
 
-# 参考
+## 参考
 [客户管理系统微服务化实战-PartI](http://servicecomb.incubator.apache.org/cn/docs/crm-part-I/)
